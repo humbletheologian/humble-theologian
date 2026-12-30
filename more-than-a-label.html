@@ -1,0 +1,82 @@
+---
+layout: default
+title: "More Than a Label"
+description: "Shayne Johnston's memoir explores identity, belonging, human dignity, faith and what it means to flourish."
+permalink: /more-than-a-label/
+image: /assets/images/more-than-a-label-cover.png
+---
+{% assign book = site.data.book %}
+<section class="hero book-hero" aria-labelledby="book-title">
+  <div class="wrap book-hero-grid">
+    <div class="book-cover">
+      <img src="{{ '/assets/images/more-than-a-label-cover.png' | relative_url }}" alt="Book cover: More Than a Label, Identity, Belonging and Human Flourishing, by Shayne Johnston. Coloured sticky notes read Athlete, Employee, Husband, Stepfather, Christian and Theology Student; one note is crumpled.">
+    </div>
+    <div class="book-hero-copy">
+      <p class="eyebrow">A memoir by Shayne Johnston</p>
+      <h1 id="book-title">More Than a Label</h1>
+      <p class="book-subtitle">Identity, Belonging and Human Flourishing</p>
+      <p class="lede">What if our value was never something we needed to prove?</p>
+      <p>In <em>More Than a Label</em>, Shayne Johnston draws on a lifetime of personal experiences and his journey to Christian faith to explore identity, belonging, human dignity and what it means to flourish.</p>
+      <p class="book-release"><strong>Publication:</strong> {{ book.publication_date }} · eBook</p>
+      <div class="book-pricing">
+        <div><strong>{{ book.preorder_price }}</strong><span>Preorder price<br>{{ book.preorder_period }}</span></div>
+        <div><strong>{{ book.regular_price }}</strong><span>Standard price<br>From {{ book.publication_date }}</span></div>
+      </div>
+      {% if book.purchase_url and book.purchase_url != empty %}
+      <div class="button-row"><a class="btn" href="{{ book.purchase_url | escape }}">View on Google Play Books</a></div>
+      {% else %}
+      <p class="book-status"><strong>Preorders opening soon.</strong> The Google Play Books link will be added once the listing is available.</p>
+      {% endif %}
+      <p class="meta">Prices shown in Australian dollars. Local prices may vary.</p>
+    </div>
+  </div>
+</section>
+<section class="section book-details" aria-labelledby="about-the-book">
+  <div class="wrap book-detail-grid">
+    <div>
+      <h2 class="section-title" id="about-the-book">About the book</h2>
+      <p>What makes us who we are? And what does it mean to truly belong?</p>
+      <p>Born with spina bifida in 1973, Shayne Johnston has represented Australia in international sporting competitions, pursued a career, experienced marriage and divorce, navigated grief and spent much of his life trying to understand where he belonged.</p>
+      <p>Becoming a Christian in his mid-forties challenged many of the assumptions he had developed about himself, others and God.</p>
+      <p>Blending personal experience with accessible theological reflection, <em>More Than a Label</em> explores identity, human dignity, relationships, inclusion, grief, faith and what it means to flourish as a human being.</p>
+      <p>Whether or not you share his Christian faith, Shayne invites you to reconsider the things by which we measure our own worth and the worth of others.</p>
+    </div>
+    <aside class="card book-reader-card" aria-labelledby="for-whom">
+      <h2 id="for-whom">Who is it for?</h2>
+      <p>Anyone who has struggled with their identity, questioned their worth or felt pressure to prove themselves. In particular:</p>
+      <ul>
+        <li>People living with disability, including younger people finding their place in the world.</li>
+        <li>Parents raising children with disability.</li>
+        <li>Christians and non-Christians exploring identity, faith and belonging.</li>
+        <li>Churches and others seeking to understand inclusion and human dignity.</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+<section class="section book-community" aria-labelledby="community-heading">
+  <div class="wrap book-detail-grid">
+    <div>
+      <h2 class="section-title" id="community-heading">Churches and community organisations</h2>
+      <p>A {{ book.community_discount }} community discount is planned from publication for churches, faith-based organisations and not-for-profits, including disability organisations.</p>
+      <p>If you are interested in using the book with your community or a reading group, please get in touch to discuss access.</p>
+      <div class="button-row"><a class="btn secondary" href="mailto:{{ site.email }}?subject=More%20Than%20a%20Label%20-%20community%20discount">Enquire about the community discount</a></div>
+    </div>
+    <div>
+      <h2 class="section-title">Explore related resources</h2>
+      <p>Continue the conversation with free resources from Humble Theologian.</p>
+      <ul class="book-resource-links">
+        <li><a href="{{ '/disability-and-church/' | relative_url }}">Disability, dignity and church life</a></li>
+        <li><a href="{{ '/bible-studies/' | relative_url }}">Bible studies</a></li>
+        <li><a href="{{ '/glossary/' | relative_url }}">Theological glossary</a></li>
+        <li><a href="{{ '/what-is-the-gospel/' | relative_url }}">What is the Gospel?</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap narrow">
+    <h2 class="section-title">About Shayne</h2>
+    <p>Shayne Johnston is a Christian writer and the creator of Humble Theologian. He has completed studies in theology and ministry and is involved in church life and pastoral care. His writing brings together lived experience, Christian faith and a particular interest in dignity, belonging and inclusion.</p>
+    <p><a href="{{ '/about/' | relative_url }}">More about Humble Theologian</a></p>
+  </div>
+</section>

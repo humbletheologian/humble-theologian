@@ -1,0 +1,8 @@
+# Set purchase_url to the public Google Play Books listing once approved.
+# Leave blank until the listing is live. Do not use the Partner Center URL.
+purchase_url: ""
+preorder_price: "A$8.99"
+regular_price: "A$12.99"
+preorder_period: "1 January – 8 February 2027"
+publication_date: "9 February 2027"
+community_discount: "50%"
